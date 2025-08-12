@@ -12,7 +12,7 @@ The full interactive dashboard is the centerpiece of this project and is hosted 
 
 **Please click the link below to explore the data and visualizations.**
 
-**[➡️ Interact with the Live Dashboard on Tableau Public](https-your-tableau-public-link-here)**
+**[➡️ Interact with the Live Dashboard on Tableau Public](https://public.tableau.com/app/profile/satwik.jaiswal/viz/CrimeDataAnalysisinIndia20012021/CrimeDataAnalysisinIndia20012021?publish=yes)**
 ---
 
 ## ✨ Key Insights & Findings
